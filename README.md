@@ -45,39 +45,35 @@ I work in finance and automation, and I build with AI: finance apps, agent plugi
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://bazaar.reconscribe.com"><img src="assets/bazaar.jpg" alt="Bazaar Sovereign" width="100%"></a>
-      <p><b><a href="https://github.com/Automationbot24x7/bazaar-sovereign">Bazaar Sovereign</a></b>: a living desert bazaar where every merchant is an NFT that owns its own money, and AI agents run your rivals.</p>
-      <p><a href="https://bazaar.reconscribe.com">Play free</a> · <a href="https://github.com/Automationbot24x7/bazaar-sovereign">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://automationbot24x7.github.io/doodle-sumo/"><img src="assets/doodle-sumo.jpg" alt="Doodle Sumo" width="100%"></a>
       <p><b><a href="https://automationbot24x7.github.io/doodle-sumo/">Doodle Sumo</a></b>: crayon doodles become 3D sumo toys. Every fighter, skeleton, move and desk-trap hinge was made with Aholo Lux3D; shove your rivals off a giant desk in the browser.</p>
       <p><a href="https://automationbot24x7.github.io/doodle-sumo/">Play</a> · <a href="https://automationbot24x7.github.io/doodle-sumo/assets/video/doodle-sumo-demo.mp4">Watch the demo</a> · <a href="https://github.com/Automationbot24x7/doodle-sumo">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://automationbot24x7.github.io/spendgrade/"><img src="assets/spendgrade.jpg" alt="Spendgrade" width="100%"></a>
       <p><b><a href="https://github.com/Automationbot24x7/spendgrade">Spendgrade</a></b>: credit checks for AI agents. Independent evaluators judge an agent's work before it gets a spending limit, and every step is on the record.</p>
       <p><a href="https://automationbot24x7.github.io/spendgrade/">Live site</a> · <a href="https://github.com/Automationbot24x7/spendgrade">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Automationbot24x7/kane-signoff"><img src="assets/signoff.jpg" alt="Signoff" width="100%"></a>
       <p><b><a href="https://github.com/Automationbot24x7/kane-signoff">Signoff</a></b>: a coding agent isn't done until Kane CLI signs off. A Stop hook tests the app in a real browser and sends every failure back to the agent until it passes.</p>
       <p><a href="https://youtu.be/z3iJZXUgozs">Watch the demo</a> · <a href="https://github.com/Automationbot24x7/kane-signoff">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://automationbot24x7.github.io/near-quantum-check/"><img src="assets/quantum-check.jpg" alt="NEAR quantum-safe checker" width="100%"></a>
       <p><b><a href="https://automationbot24x7.github.io/near-quantum-check/">NEAR quantum-safe checker</a></b>: type any NEAR account and see whether its keys are post-quantum (ML-DSA) or classic, with the three commands to upgrade. Includes a scan of every mainnet validator's owner account.</p>
       <p><a href="https://automationbot24x7.github.io/near-quantum-check/">Try it free</a> · <a href="https://x.com/ReconScribe/status/2123038289171214513">Watch the video</a> · <a href="https://github.com/Automationbot24x7/near-quantum-check">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://reconscribe.com"><img src="assets/reconscribe.jpg" alt="ReconScribe" width="100%"></a>
       <p><b><a href="https://reconscribe.com">ReconScribe</a></b>: a free AI leaderboard, AI credits and hackathon guides, plus finance and tax calculators, Excel templates and source-backed guides.</p>
       <p><a href="https://reconscribe.com">reconscribe.com</a> · <a href="https://www.youtube.com/@ReconScribe">YouTube</a></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
