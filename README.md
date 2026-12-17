@@ -62,9 +62,9 @@ I work in finance and automation, and I build with AI: finance apps, agent plugi
       <p><a href="https://youtu.be/z3iJZXUgozs">Watch the demo</a> · <a href="https://github.com/Automationbot24x7/kane-signoff">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://automationbot24x7.github.io/near-quantum-check/"><img src="assets/quantum-check.jpg" alt="NEAR quantum-safe checker" width="100%"></a>
-      <p><b><a href="https://automationbot24x7.github.io/near-quantum-check/">NEAR quantum-safe checker</a></b>: type any NEAR account and see whether its keys are post-quantum (ML-DSA) or classic, with the three commands to upgrade. Includes a scan of every mainnet validator's owner account.</p>
-      <p><a href="https://automationbot24x7.github.io/near-quantum-check/">Try it free</a> · <a href="https://x.com/ReconScribe/status/2123038289171214513">Watch the video</a> · <a href="https://github.com/Automationbot24x7/near-quantum-check">Code</a></p>
+      <a href="https://devpost.com/software/lastcut"><img src="assets/lastcut.jpg" alt="LastCut" width="100%"></a>
+      <p><b><a href="https://devpost.com/software/lastcut">LastCut</a></b>: a carving guide for lino printing on Snap SPECS. The mirrored next cut sits on your block, and a test print made from your actual cuts catches a missed ridge before you ink.</p>
+      <p><a href="https://youtu.be/Prga3nz1r4s">Watch the demo</a> · <a href="https://devpost.com/software/lastcut">Devpost</a> · <a href="https://github.com/Automationbot24x7/lastcut">Code</a></p>
     </td>
   </tr>
   <tr>
@@ -72,11 +72,6 @@ I work in finance and automation, and I build with AI: finance apps, agent plugi
       <a href="https://reconscribe.com"><img src="assets/reconscribe.jpg" alt="ReconScribe" width="100%"></a>
       <p><b><a href="https://reconscribe.com">ReconScribe</a></b>: a free AI leaderboard, AI credits and hackathon guides, plus finance and tax calculators, Excel templates and source-backed guides.</p>
       <p><a href="https://reconscribe.com">reconscribe.com</a> · <a href="https://www.youtube.com/@ReconScribe">YouTube</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://devpost.com/software/lastcut"><img src="assets/lastcut.jpg" alt="LastCut" width="100%"></a>
-      <p><b><a href="https://devpost.com/software/lastcut">LastCut</a></b>: a carving guide for lino printing on Snap SPECS. The mirrored next cut sits on your block, and a test print made from your actual cuts catches a missed ridge before you ink.</p>
-      <p><a href="https://youtu.be/Prga3nz1r4s">Watch the demo</a> · <a href="https://devpost.com/software/lastcut">Devpost</a> · <a href="https://github.com/Automationbot24x7/lastcut">Code</a></p>
     </td>
   </tr>
 </table>
